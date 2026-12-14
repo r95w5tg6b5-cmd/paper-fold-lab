@@ -4,136 +4,39 @@
 :root{--ink:#18343e;--muted:#60747c;--green:#087969;--greenlight:#e8f4ef;--blue:#2976a4;--orange:#e3933b;--line:#dce7e7;--bg:#eff5f5}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif}button{font:inherit;cursor:pointer;touch-action:manipulation;border:0}button:focus-visible,summary:focus-visible{outline:3px solid #e3933b;outline-offset:3px}button:disabled{opacity:.42;cursor:default}[hidden]{display:none!important}header{background:#183c49;color:#fff;padding:14px 20px}header>div{max-width:1040px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}h1{font-size:clamp(23px,4vw,32px);line-height:1.2;margin:0}header small{font-size:11px;color:#c1dfdf;letter-spacing:.08em}main{max-width:1072px;margin:auto;padding:14px 16px 24px}nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}nav button{background:white;border:1px solid var(--line);border-radius:11px;min-height:54px;font-weight:700;color:var(--ink)}nav button[aria-selected=true]{background:var(--green);color:white;border-color:var(--green)}nav small{display:block;font-size:10px;letter-spacing:.1em}section{background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(13px,2.4vw,25px);box-shadow:0 6px 24px #244a4910}.goal{display:flex;gap:12px;align-items:flex-start;margin-bottom:16px}.number{border-radius:10px;background:var(--greenlight);color:var(--green);font-size:15px;font-weight:800;padding:8px 11px;flex-shrink:0}h2{font-size:clamp(21px,3.2vw,29px);line-height:1.35;margin:0 0 4px}p{margin:4px 0} .sub{font-size:14px;color:var(--muted)}.columns{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;align-items:start}.stage{background:#f1f7f6;border:1px solid var(--line);border-radius:12px;padding:8px;overflow:hidden}svg{display:block;width:100%;height:auto}svg text{font-family:inherit;fill:var(--ink)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:9px 0}.stat{background:#edf4f3;padding:10px 6px;border-radius:10px;text-align:center;min-width:0}.stat span{font-size:12px;color:var(--muted);display:block}.stat strong{font-size:clamp(19px,3.1vw,30px);font-variant-numeric:tabular-nums;white-space:nowrap}.stat strong small{font-size:12px;font-weight:500}.controls{display:flex;gap:8px;align-items:stretch}.primary,.secondary,.choice{min-height:46px;border-radius:10px;padding:10px 14px;font-weight:750}.primary{background:var(--green);color:white}.secondary,.choice{background:white;color:var(--ink);border:1px solid #b9cdcd}.controls .primary{flex:1;font-size:18px}.choice[aria-pressed=true]{background:var(--greenlight);border-color:var(--green);color:var(--green)}.tiny{font-size:12px;color:var(--muted);margin:7px 0}h3{margin:0 0 6px;font-size:16px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:center;border-bottom:1px solid var(--line);padding:7px 4px}th{font-size:12px;color:var(--muted);background:#eff5f4}td{font-size:16px}tr.current td{background:var(--greenlight);font-weight:750;color:var(--green)}td.pending{color:#a6b4b6}.task{background:var(--greenlight);border-radius:10px;padding:12px 14px;margin-top:12px;font-size:15px}.task strong{color:var(--green)}.next{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:12px;flex-wrap:wrap}details{margin-top:10px;font-size:14px;color:var(--muted)}summary{cursor:pointer;color:var(--green);font-weight:700;padding:5px 0}.predict{background:#f1f7f6;border-radius:12px;padding:13px;margin:8px 0 12px}.choices{display:flex;gap:8px;margin-top:9px}.choices button{flex:1}.pairgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pair{border:1px solid var(--line);border-radius:12px;padding:10px;min-width:0;background:#f8fbfb}.pair h3{font-size:clamp(17px,3vw,24px);text-align:center}.pair .stage{padding:3px}.numbers{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.numbers>div{text-align:center;background:#eaf2f3;border-radius:7px;padding:5px 2px}.numbers span{display:block;font-size:11px;color:var(--muted)}.numbers b{font-size:clamp(16px,2.5vw,25px);font-variant-numeric:tabular-nums;white-space:nowrap}.numbers small{font-size:11px;font-weight:500}.compare{border-top:1px solid var(--line);margin-top:14px;padding-top:12px}.legend{display:flex;gap:14px;font-size:12px;color:var(--muted);flex-wrap:wrap}.swatch{display:inline-block;width:11px;height:11px;margin-right:5px;border-radius:2px}.formula{font-size:18px;font-family:Georgia,"Times New Roman",serif}.answergrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.answergrid>div{background:#f1f7f6;border-radius:8px;padding:8px}.answergrid p{margin:3px 0}.fraction{display:inline-flex;vertical-align:middle;flex-direction:column;text-align:center;line-height:1.25;margin:0 3px}.fraction span:first-child{border-bottom:1px solid currentColor}.full{width:100%;margin-top:10px}.status{min-height:22px;text-align:center;font-size:13px;color:var(--green);font-weight:700}footer{text-align:center;font-size:11px;color:var(--muted);margin-top:16px}@media(max-width:680px){main{padding:10px 10px 20px}.columns{grid-template-columns:1fr;gap:12px}.pair{padding:7px}.goal{gap:8px}.numbers b{font-size:16px}.controls .primary{font-size:16px}.secondary{padding:9px 10px}.pairgrid{gap:7px}}@media(max-width:360px){.pairgrid,.answergrid{grid-template-columns:1fr}.stat strong{font-size:18px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .layerdetail{margin:5px 0}.layerScroll{max-height:160px;overflow:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:8px;background:#fff}.layerScroll svg{width:100%;display:block;max-width:none}.layerScroll:focus-visible{outline:2px solid var(--green)}
 nav{grid-template-columns:repeat(3,minmax(0,1fr))}nav button{padding:6px 3px}.spacegrid{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;align-items:start}.spacegrid>div{min-width:0}.spacecard{background:#101e3b;border-radius:14px;color:#f4f8ff;overflow:hidden;padding:15px 14px 12px}.spacetop{display:flex;justify-content:space-between;align-items:start;gap:8px}.spacetop small{color:#b6c8e8;font-size:12px}.spacetop h3{font-size:clamp(19px,3vw,26px);margin:2px 0}.spacetop span{font-size:13px;color:#d9e3f7}.spacebadge{border:1px solid #53688d;border-radius:20px;padding:5px 10px;font-size:12px;white-space:nowrap}.spacecard svg text{fill:#eaf1ff}.spacebottom{display:flex;gap:6px;justify-content:space-between;align-items:center;min-height:45px;font-size:14px;font-weight:700;flex-wrap:wrap}.spaceNext{background:#f9d99d;color:#293248;border-radius:8px;padding:9px 13px;font-weight:700}.spaceStats{grid-template-columns:1fr 2fr}.spaceStats .stat strong{white-space:normal;overflow-wrap:anywhere;font-size:clamp(18px,2.5vw,25px)}.foldpulse{display:flex;align-items:center;justify-content:center;gap:10px;height:40px;font-size:12px;color:var(--muted);margin:0 0 6px}.stack3{width:46px;height:20px;position:relative;perspective:80px}.stack3 i{position:absolute;background:#acd6df;left:2px;top:8px;width:21px;height:8px;border:1px solid #527d87}.stack3 i+ i{left:23px;background:#f5c381;transform-origin:left center}.foldpulse.active i+i{animation:fold3 .58s ease-in-out both}@keyframes fold3{0%{transform:rotateY(0)}100%{transform:translateY(-8px) rotateY(180deg)}}.jump3{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px;font-size:13px}.jump3 input{width:70px;padding:9px;border:1px solid #b9cdcd;border-radius:8px;font:inherit;font-size:16px}.jump3 button{min-height:42px;padding:7px 10px}.records3{display:grid;gap:6px}.record3{border:1px solid var(--line);border-radius:9px;padding:9px 10px;display:flex;justify-content:space-between;align-items:center;gap:8px;background:#f8fbfb}.record3.active{border-color:var(--green)}.record3 b{font-size:14px}.record3 small{display:block;color:var(--muted);font-size:11px}.record3 .result3{font-size:13px;text-align:right;white-space:nowrap;color:var(--muted)}.record3 .confirmed3{color:var(--green);font-weight:700}.bigdigits{overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.spacecard .scene3{animation:scene3 .45s ease-out}@keyframes scene3{from{opacity:.3;transform:scale(.94);transform-origin:center}to{opacity:1;transform:scale(1);transform-origin:center}}@media(max-width:680px){.spacegrid{grid-template-columns:1fr;gap:12px}nav button{font-size:13px}nav small{font-size:9px}.spacecard{padding:12px 9px}.spacegrid .controls .primary{font-size:15px;padding:9px 6px}}
-.targetList3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
-.targetList3 button{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;text-align:left;padding:9px 11px;min-height:65px;background:#f7faf9;color:var(--ink);border:1px solid var(--line);border-radius:10px;line-height:1.35}
-.targetList3 button[aria-pressed=true]{border-color:#087969;background:#e4f4ed;box-shadow:inset 0 0 0 1px #087969}
-.targetList3 small{font-size:12px;color:#49646b}.targetList3 b{font-size:14px}.targetList3 .checked3{color:#096551;font-weight:700}
-.recordTitle3{margin:14px 0 5px}.recordTable3{min-width:0;margin:9px 0}.recordTable3 table{font-variant-numeric:tabular-nums}.recordTable3 td{padding:8px 4px;overflow-wrap:anywhere}.recordTable3 tr[data-current=true]{background:#eaf5f1}.recordTable3 .reach3{font-weight:750;color:#08705d}.recordTable3 .not3{color:#4f5f67}.clear3 button{min-height:44px;margin-top:6px}.error3{color:#a5362e;font-weight:700;font-size:14px}.jump3 input[aria-invalid=true]{border-color:#a5362e}.spaceNext{min-height:44px}.spacebottom span{flex:1 1 195px}.stat span,.tiny{overflow-wrap:anywhere}
-@media(max-width:680px){.targetList3{grid-template-columns:repeat(2,minmax(0,1fr))}.targetList3 button{min-height:56px}.spacecard{padding:11px}.jump3{row-gap:6px}.recordTable3 th{white-space:normal}}
-@media(max-width:365px){.controls button{font-size:13px}.news3{font-size:12px}.spacebadge{padding:4px 6px}}
-@media(prefers-reduced-motion:reduce){.foldpulse.active i+i,.scene3{animation:none!important}}
-.mobileJournal3{display:none;min-height:44px}.recordTitle3:focus-visible{outline:3px solid #e3933b;outline-offset:3px}
-@media(max-width:760px){
- .controls .primary,.controls .secondary{min-height:46px}
- .controls{gap:6px}.spacecard svg{max-height:190px}.foldpulse{height:29px}
- .jump3{align-items:center}.spacebottom{min-height:38px}.jump3 input{min-height:44px}
- #controlsJump3{margin-top:2px}.recordTitle3{scroll-margin-top:12px}
-}
-@media(max-width:680px){.mobileJournal3{display:inline-flex;align-items:center;justify-content:center}}
-@media(max-width:430px){
- main{padding:9px 10px 17px}section{padding:12px 10px}header{padding:11px 14px}
- .goal{gap:8px;margin-bottom:10px}nav{gap:5px;margin-bottom:8px}nav button{font-size:12px;min-height:49px;padding:5px 1px}nav small{font-size:9.5px;letter-spacing:0}
- .targetList3{gap:5px;margin-bottom:9px}.targetList3 button{padding:6px 8px}.targetList3 b{font-size:13px}
- .spacecard svg{max-height:151px}.spaceStats .stat{padding:6px 4px}.spaceStats .stat strong{font-size:19px}.spacegrid{gap:12px}
- .jump3 #journalJump3{margin-left:auto}.spacebottom{min-height:32px}
-}
-@media(max-width:365px){.jump3 #journalJump3{margin-left:0}.jump3 label{font-size:12px}.jump3 input{width:58px}.controls button{font-size:13px}}
-.spaceStatusNear3{border-left:3px solid #77b7aa;background:#eff7f5;padding:7px 9px;margin:8px 0;color:#214c48;font-weight:700;font-size:14px;line-height:1.45}
-.recordTitle3{margin:0 0 5px}.journalActions3{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.journalActions3 .spaceNext{background:#087969;color:#fff}.worksheetNote3{margin-top:11px}
-.recordTable3 td:nth-child(2){text-align:right;padding-right:8px}.recordTable3 td:nth-child(3){line-height:1.3;white-space:normal}
-.recordTable3 th:first-child{white-space:nowrap}.recordTable3 thead th:nth-child(2){text-align:right;padding-right:8px}
-@media(max-width:680px){.recordTable3 th,.recordTable3 td{font-size:13px}.journalActions3 .spaceNext,.journalActions3 .secondary{padding:6px 9px}.recordTitle3{margin:0 0 3px}}
-#record1:focus-visible{outline:3px solid #e3933b;outline-offset:3px}
-#barsPhone2{display:none}
-@media(max-width:610px){
- #bars{display:none}#barsPhone2{display:block;font-size:13px;line-height:1.4;font-variant-numeric:tabular-nums;--grow:0}
- .graphBand2+.graphBand2{border-top:1px solid var(--line);margin-top:9px;padding-top:8px}
- .graphRow2{margin-top:5px}.graphTrack2{height:16px;position:relative;background:#fff;border-radius:3px;outline:1px solid #d0dede;overflow:hidden}
- .graphTrack2::before,.graphTrack2::after{content:"";height:100%;position:absolute;top:0}
- .graphTrack2::before{left:0;width:var(--base);background:var(--blue)}
- .graphTrack2::after{left:var(--base);width:calc(var(--base) * var(--grow));background:repeating-linear-gradient(135deg,#e3933b 0 4px,#ffce93 4px 7px)}
- .graphScale2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-top:3px;color:var(--ink);text-align:center}.graphScale2 span:first-child{text-align:left}.graphScale2 span:last-child{text-align:right}
- .legend .addedKey2{background:repeating-linear-gradient(135deg,#e3933b 0 4px,#ffce93 4px 7px)!important}
-}
 </style></head><body>
-<header><div><h1>紙折りラボ</h1><small>数学Ⅱ・冬休み課題<br>v6.8</small></div></header>
-<main><nav role="tablist" aria-label="ラボ選択"><button id="tab1" role="tab" aria-controls="lab1" aria-selected="true" data-lab="1"><small>LAB 01 / 問2</small>厚さの規則</button><button id="tab2" role="tab" aria-controls="lab2" aria-selected="false" data-lab="2"><small>LAB 02 / 問3</small>増え方の比較</button><button id="tab3" role="tab" aria-controls="lab3" aria-selected="false" data-lab="3"><small>LAB 03 / 問4・5</small>宇宙探索</button></nav>
-<section id="lab1" role="tabpanel" aria-labelledby="tab1"><div class="goal"><span class="number">01</span><div><h2>紙を6回折って、規則を見つけよう。</h2><p class="sub">最初の厚さは0.1mm。ボタンを押して、表を埋めよう。</p></div></div>
-<div class="columns"><div><div class="stage"><svg id="fold1" viewBox="0 0 440 300" role="img" aria-label="紙を半分に折る模式図"></svg></div><div class="stats" aria-live="polite"><div class="stat"><span>折った回数</span><strong id="count1"></strong></div><div class="stat"><span>層の数</span><strong id="layers1"></strong></div><div class="stat"><span>厚さ（理論値）</span><strong id="thick1"></strong></div></div><div class="controls"><button id="undo1" class="secondary" aria-label="1回戻す">↶ 戻す</button><button id="do1" class="primary">半分に折る</button><button id="reset1" class="secondary">最初から</button></div><details class="layerdetail"><summary>層を1枚ずつ拡大して見る</summary><p class="tiny" id="inspectLabel1"></p><div class="layerScroll" id="inspect1" tabindex="0" aria-label="層の拡大図"></div></details><p class="tiny">40cm四方の紙を縦・横交互に折る理想モデル。上の図は同じ縮尺、断面は拡大表示です。実際に折れることを示すものではありません。</p></div><div><h3 id="record1" tabindex="-1">観察記録</h3><table><thead><tr><th scope="col">回数（回）</th><th scope="col">層の枚数</th><th scope="col">理論上の厚さ（mm）</th></tr></thead><tbody id="table1"></tbody></table><div class="task" id="task1"><strong>やること</strong><br>6回まで折って、問2の表に記録しよう。</div><details><summary>考えるヒント</summary>1回折るたびに、前の厚さに対してどう変わるかな？</details><button id="next1" class="primary full" data-lab="2" hidden>LAB 02へ →</button><button id="extra1" class="secondary full" hidden>さらに折ってみる（任意）</button></div></div></section>
+<header><div><h1>紙折りラボ</h1><small>数学Ⅱ・指数関数<br>v6.0</small></div></header>
+<main><div class="task" style="margin:0 0 12px"><form id="studentForm" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><label for="studentNo"><b>出席番号</b></label><input id="studentNo" type="number" min="1" max="40" step="1" required inputmode="numeric" placeholder="1〜40" style="width:88px;font:inherit;padding:9px;border:1px solid #9db6b4;border-radius:8px"><button class="primary" id="applyStudent" type="submit">設定する</button><strong id="studentStatus" aria-live="polite">自分の番号を入力しよう</strong></form><small>出席番号 ÷ 100 が最初の厚さ（mm）。全LAB共通の条件です。番号を変更すると観察記録をリセットします。</small></div><div id="labContent" hidden><nav role="tablist" aria-label="ラボ選択"><button id="tab1" role="tab" aria-controls="lab1" aria-selected="true" data-lab="1"><small>LAB 01 / 問2</small>厚さの規則</button><button id="tab2" role="tab" aria-controls="lab2" aria-selected="false" data-lab="2"><small>LAB 02 / 問3</small>増え方の比較</button><button id="tab3" role="tab" aria-controls="lab3" aria-selected="false" data-lab="3"><small>LAB 03 / 問4・5</small>宇宙探索</button></nav>
+<section id="lab1" role="tabpanel" aria-labelledby="tab1"><div class="goal"><span class="number">01</span><div><h2>紙を6回折って、規則を見つけよう。</h2><p class="sub">最初の厚さは<span class="initialThickness"></span>mm。ボタンを押して、表を埋めよう。</p></div></div>
+<div class="columns"><div><div class="stage"><svg id="fold1" viewBox="0 0 440 300" role="img" aria-label="紙を半分に折る模式図"></svg></div><div class="stats" aria-live="polite"><div class="stat"><span>折った回数</span><strong id="count1"></strong></div><div class="stat"><span>層の数</span><strong id="layers1"></strong></div><div class="stat"><span>厚さ（理論値）</span><strong id="thick1"></strong></div></div><div class="controls"><button id="undo1" class="secondary" aria-label="1回戻す">↶ 戻す</button><button id="do1" class="primary">半分に折る</button><button id="reset1" class="secondary">最初から</button></div><details class="layerdetail"><summary>層を1枚ずつ拡大して見る</summary><p class="tiny" id="inspectLabel1"></p><div class="layerScroll" id="inspect1" tabindex="0" aria-label="層の拡大図"></div></details><p class="tiny">40cm四方の紙を縦・横交互に折る理想モデル。上の図は同じ縮尺、断面は拡大表示です。実際に折れることを示すものではありません。</p></div><div><h3>観察記録</h3><table><thead><tr><th>回数（回）</th><th>層の数</th><th>厚さ（mm）</th></tr></thead><tbody id="table1"></tbody></table><div class="task" id="task1"><strong>やること</strong><br>6回まで折って、問2の表に記録しよう。</div><details><summary>考えるヒント</summary>1回折るたびに、前の厚さに対してどう変わるかな？</details><button id="next1" class="primary full" data-lab="2" hidden>LAB 02へ →</button><button id="extra1" class="secondary full" hidden>さらに折ってみる（任意）</button></div></div></section>
 <section id="lab2" role="tabpanel" aria-labelledby="tab2" hidden><div class="goal"><span class="number">02</span><div><h2>同じ1回でも、増える厚さは同じ？</h2><p class="sub">1→2回と10→11回を比べよう。</p></div></div>
-<div class="predict"><strong>① 予想しよう</strong><p class="sub">まず、プリントの問3の予想に印をつけよう。</p><div class="choices"><button class="choice" data-pred="same" aria-pressed="false">等しい</button><button class="choice" data-pred="different" aria-pressed="false">異なる</button></div></div>
-<div id="experiment" hidden><h3>② もう1回ずつ折って比べよう</h3><div class="pairgrid"><div class="pair"><h3>1回 → 2回</h3><div class="stage"><svg id="foldA" viewBox="0 0 440 300" role="img" aria-label="1回折った紙"></svg></div><details class="layerdetail"><summary>層の拡大図</summary><p class="tiny" id="inspectLabelA"></p><div class="layerScroll" id="inspectA" tabindex="0" aria-label="層の拡大図"></div></details><div class="numbers"><div><span>折る前</span><b>0.2 <small>mm</small></b></div><div><span>折った後</span><b id="afterA">？</b></div></div></div><div class="pair"><h3>10回 → 11回</h3><div class="stage"><svg id="foldB" viewBox="0 0 440 300" role="img" aria-label="10回折った紙"></svg></div><details class="layerdetail"><summary>層の拡大図</summary><p class="tiny" id="inspectLabelB"></p><div class="layerScroll" id="inspectB" tabindex="0" aria-label="層の拡大図"></div></details><div class="numbers"><div><span>折る前</span><b>102.4 <small>mm</small></b></div><div><span>折った後</span><b id="afterB">？</b></div></div></div></div><p class="tiny">左右の立体図は同じ縮尺。断面のみ拡大表示です。10→11回は現実の折り動作ではなく、理想モデルの仮想実験です。</p><button id="do2" class="primary full">2つの紙を、もう1回折る</button><div class="status" id="status2" aria-live="polite"></div>
-<div id="compare2" class="compare" hidden><h3>③ 増えた部分を比べよう</h3><div class="legend"><span><i class="swatch" style="background:var(--blue)"></i>折る前の厚さ</span><span><i class="swatch addedKey2" style="background:var(--orange)"></i>増えた厚さ</span></div><div class="stage"><svg id="bars" viewBox="0 0 560 240" role="img" aria-label="同じ尺度で厚さを比較"></svg>
-<div id="barsPhone2">
- <div class="graphBand2"><strong>同じ目盛りで比較（mm）</strong>
-  <div class="graphRow2">1回 → 2回<div class="graphTrack2" style="--base:0.09765625%" aria-hidden="true"></div></div>
-  <div class="graphRow2">10回 → 11回<div class="graphTrack2" style="--base:50%" aria-hidden="true"></div></div>
-  <div class="graphScale2" aria-label="目盛り"><span>0</span><span>102.4</span><span>204.8</span></div>
- </div>
- <div class="graphBand2"><strong>1回 → 2回の拡大図（512倍、mm）</strong>
-  <div class="graphRow2"><div class="graphTrack2" style="--base:50%" aria-hidden="true"></div></div>
-  <div class="graphScale2" aria-label="目盛り"><span>0</span><span>0.2</span><span>0.4</span></div>
- </div>
-</div></div><p class="tiny">同じ目盛りで比較しています。1→2回の棒は非常に短いため、下に拡大図も表示しています。</p><div class="task" id="task2"><strong>プリントの問3に書こう</strong><p>「増えた厚さ（mm）」と「厚さの倍率（倍）」を、それぞれ計算して表に書こう。</p><p>実験の写真と見比べて、何が等しく、何が異なるか。その理由を自分の言葉で説明しよう。</p></div><details id="calcHint2"><summary>計算のヒント</summary>増えた厚さ＝後の厚さ − 前の厚さ<br>厚さの倍率＝後の厚さ ÷ 前の厚さ</details><details id="calcCheck2"><summary>自分で計算してから答えを確かめる</summary><div class="answergrid"><div><b>1回 → 2回</b><p class="formula">0.4 − 0.2 = 0.2 mm</p><p class="formula"><span class="fraction"><span>0.4</span><span>0.2</span></span> = 2 倍</p></div><div><b>10回 → 11回</b><p class="formula">204.8 − 102.4 = 102.4 mm</p><p class="formula"><span class="fraction"><span>204.8</span><span>102.4</span></span> = 2 倍</p></div></div></details><div class="next"><button class="secondary" id="replay2">もう一度見る</button><button class="secondary" id="reset2">予想からやり直す</button><button class="primary" data-lab="3">LAB 03へ →</button></div></div></div></section>
+<div class="predict"><strong>① 予想しよう</strong><p class="sub">増える厚さは同じ？　理由は教材に書こう。</p><div class="choices"><button class="choice" data-pred="same" aria-pressed="false">同じ</button><button class="choice" data-pred="different" aria-pressed="false">違う</button></div></div>
+<div id="experiment" hidden><h3>② もう1回ずつ折って比べよう</h3><div class="pairgrid"><div class="pair"><h3>1回 → 2回</h3><div class="stage"><svg id="foldA" viewBox="0 0 440 300" role="img" aria-label="1回折った紙"></svg></div><details class="layerdetail"><summary>層の拡大図</summary><p class="tiny" id="inspectLabelA"></p><div class="layerScroll" id="inspectA" tabindex="0" aria-label="層の拡大図"></div></details><div class="numbers"><div><span>折る前</span><b id="beforeA"></b></div><div><span>折った後</span><b id="afterA">？</b></div></div></div><div class="pair"><h3>10回 → 11回</h3><div class="stage"><svg id="foldB" viewBox="0 0 440 300" role="img" aria-label="10回折った紙"></svg></div><details class="layerdetail"><summary>層の拡大図</summary><p class="tiny" id="inspectLabelB"></p><div class="layerScroll" id="inspectB" tabindex="0" aria-label="層の拡大図"></div></details><div class="numbers"><div><span>折る前</span><b id="beforeB"></b></div><div><span>折った後</span><b id="afterB">？</b></div></div></div></div><p class="tiny">左右の立体図は同じ縮尺。断面のみ拡大表示です。10→11回は現実の折り動作ではなく、理想モデルの仮想実験です。</p><button id="do2" class="primary full">2つの紙を、もう1回折る</button><div class="status" id="status2" aria-live="polite"></div>
+<div id="compare2" class="compare" hidden><h3>③ 増えた部分を比べよう</h3><div class="legend"><span><i class="swatch" style="background:var(--blue)"></i>折る前の厚さ</span><span><i class="swatch" style="background:var(--orange)"></i>増えた厚さ</span></div><div class="stage"><svg id="bars" viewBox="0 0 560 240" role="img" aria-label="同じ尺度で厚さを比較"></svg></div><p class="tiny">同じ目盛りで比較しています。1→2回の棒は非常に短いため、下に拡大図も表示しています。</p><div class="task"><strong>教材の問3に書こう</strong><br>それぞれ何mm増えた？　何倍になった？<br>何が同じで、何が違う？</div><details><summary>計算のヒント</summary>増えた厚さ＝後の厚さ − 前の厚さ<br>厚さの倍率＝後の厚さ ÷ 前の厚さ</details><details><summary>自分の計算を確かめる</summary><div class="answergrid" id="answerGrid"></div></details><div class="next"><button class="secondary" id="replay2">もう一度見る</button><button class="secondary" id="reset2">予想からやり直す</button><button class="primary" data-lab="3">LAB 03へ →</button></div></div></div></section>
 <section id="lab3" role="tabpanel" aria-labelledby="tab3" hidden>
-<div class="goal"><span class="number">03</span><div><h2>月のその先へ！</h2><p class="sub">まず月へ。その後、3つの目標を調べよう。最初の厚さは 0.1 mm。</p></div></div>
-<div class="targetList3" id="targetList3" role="group" aria-label="調べる目標"></div>
+<div class="goal"><span class="number">03</span><div><h2>月のその先へ！</h2><p class="sub">紙を折り続け、どこまで届くか調べよう。最初の厚さは<span class="initialThickness"></span>mm。</p></div></div>
 <div class="spacegrid"><div>
 <div class="spacecard">
 <div class="spacetop"><div><small>現在の目標</small><h3 id="goal3"></h3><span id="distance3"></span></div><div class="spacebadge" id="stage3"></div></div>
 <svg id="space3" viewBox="0 0 540 235" role="img" aria-label="厚さと目標の比較"></svg>
+<div class="spacebottom"><span id="spaceStatus3" aria-live="polite"></span><button id="next3" class="spaceNext" hidden>次の目標へ →</button></div>
 </div>
 <div class="stats spaceStats"><div class="stat"><span>折った回数</span><strong id="count3">0</strong></div><div class="stat"><span>理論上の厚さ</span><strong id="thick3"></strong></div></div>
 <div class="foldpulse" id="pulse3" aria-hidden="true"><div class="stack3"><i></i><i></i></div><span>半分に折るたび、厚さが2倍</span></div>
-<div class="controls" id="controlRow3"><button id="back3" class="secondary">−1回</button><button id="do3" class="primary">半分に折る（＋1回）</button><button id="five3" class="secondary">＋5回</button></div>
-<p class="spaceStatusNear3" id="spaceStatus3" role="status"></p>
-<div class="jump3"><label for="jump3">回数を指定</label><input id="jump3" type="text" inputmode="numeric" autocomplete="off" value="0" aria-describedby="jumpError3"><button class="secondary" id="go3">この回数を調べる</button><button class="secondary mobileJournal3" id="journalJump3" type="button">記録を見る</button></div>
-<p class="error3" id="jumpError3" role="status" hidden></p>
-</div><div>
-
-<h3 class="recordTitle3" id="journal3" tabindex="-1">今の目標の記録</h3>
-<p id="recordHint3" class="sub"></p>
-<div class="recordTable3">
-<table aria-label="調べた厚さと到達判定"><thead><tr><th scope="col">回数</th><th scope="col" id="recordUnit3">厚さ</th><th scope="col">判定</th></tr></thead><tbody id="records3"></tbody></table>
-</div>
-<div class="journalActions3">
-<button class="secondary mobileJournal3" type="button" id="controlsJump3">折る操作に戻る</button>
-<button id="next3" class="spaceNext" hidden>次の目標を調べる</button>
-</div>
-<div class="task worksheetNote3" id="worksheetTask3"></div>
-<p class="tiny">0〜120回の理論値です。実際にその回数まで折れることを示すものではありません。</p>
+<div class="controls"><button id="back3" class="secondary">−1回</button><button id="do3" class="primary">半分に折る（＋1回）</button><button id="five3" class="secondary">＋5回</button></div>
+<div class="jump3"><label for="jump3">回数を指定</label><input id="jump3" type="number" min="0" max="120" step="1" inputmode="numeric" value="0"><button class="secondary" id="go3">調べる</button><button class="secondary" id="reset3">最初から</button></div>
+<p class="tiny" id="recordKm3" aria-live="polite"></p><p class="tiny">最大120回。折り動作は模式表現です。実際に折れることを意味しません。</p>
 <details><summary>層の数と厚さの詳細</summary><p id="exact3" class="bigdigits"></p><p id="km3" class="bigdigits"></p><p id="ly3" class="bigdigits"></p></details>
-<details class="clear3"><summary>探索記録を消す</summary><p class="sub">4つの目標の記録を消して、月の0回から始めます。</p><button class="secondary" id="reset3">4つの記録を消す</button></details>
-<p id="storage3" class="tiny"></p>
+</div><div>
+<div class="task" style="margin-top:0"><strong>やること</strong><br>月に届いたら、1回戻して届かないことを確認しよう。問4を終えたら、太陽・天の川銀河の直径・観測可能な宇宙の直径の最小回数と、そのときの厚さ（km）を教材の問5に記録しよう。</div>
+<h3 style="margin-top:14px">探索記録</h3><div id="records3" class="records3"></div>
+<p class="tiny">「確認済み」は、届く回数とその1回前の両方を実際に調べた記録です。回数を飛ばした場合は、境界を探そう。</p>
 <details><summary>距離の出典・単位</summary><p>1光年 ≈ 9.46 × 10<sup>12</sup> km。距離・直径は概算値。宇宙全体の大きさは不明です。</p><p>参考：<a href="https://science.nasa.gov/sun/facts/" target="_blank" rel="noopener">NASA 太陽・恒星</a>、<a href="https://science.nasa.gov/moon/facts/" target="_blank" rel="noopener">月</a>、<a href="https://science.nasa.gov/universe/stories/quick-reads/how-big-is-our-galaxy-the-milky-way/" target="_blank" rel="noopener">銀河</a>、<a href="https://www.nasa.gov/science-research/astrophysics/how-big-is-space-we-asked-a-nasa-expert-episode-61/" target="_blank" rel="noopener">観測可能な宇宙</a></p></details>
 </div></div></section>
-<footer>理想モデルによるシミュレーション。個人情報の入力は不要。<br><span id="saveNote"></span></footer></main>
+</div><footer>理想モデルによるシミュレーション ｜ 番号は端末内の計算にのみ使用・外部送信なし</footer></main>
 <script>
-'use strict';const $=id=>document.getElementById(id),$$=s=>Array.from(document.querySelectorAll(s));const fmt=n=>n.toLocaleString('ja-JP',{maximumFractionDigits:1,minimumFractionDigits:0}),th=n=>2**n/10;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;const text=(x,y,s,attr='')=>`<text x="${x}" y="${y}" ${attr}>${s}</text>`;const poly=(points,fill,stroke='#4e8490',width=1.2)=>`<polygon points="${points.map(p=>p.join(',')).join(' ')}" fill="${fill}" stroke="${stroke}" stroke-width="${width}" stroke-linejoin="round"/>`;
-const STORE12='paper-fold-lab:v6:class';
-let activeLab=1;
-function selectLab(n,focus=false,write=true){
- activeLab=n;
- for(const i of [1,2,3]){
-  $('lab'+i).hidden=i!==n;
-  $('tab'+i).setAttribute('aria-selected',String(i===n));
-  $('tab'+i).tabIndex=i===n?0:-1;
- }
- if(focus)$('tab'+n).focus();
- window.scrollTo(0,0);
- if(write)saveClass();
-}
-$$('[data-lab]').forEach(b=>b.onclick=()=>selectLab(+b.dataset.lab,true));
-for(const i of [1,2,3])$('tab'+i).addEventListener('keydown',e=>{
- let next=null;
- if(e.key==='ArrowRight')next=i%3+1;
- if(e.key==='ArrowLeft')next=(i+1)%3+1;
- if(e.key==='Home')next=1;
- if(e.key==='End')next=3;
- if(next!==null){e.preventDefault();selectLab(next,true)}
-});
-function saveClass(part='lab'){
- try{
-  let data;
-  try{data=JSON.parse(localStorage.getItem(STORE12)||'{}')}catch{}
-  if(!data||typeof data!=='object'||Array.isArray(data))data={};
-  data.lab=activeLab;
-  if(part==='one')data.one={n,visited,limit};
-  if(part==='two')data.two={pred,done:done2};
-  localStorage.setItem(STORE12,JSON.stringify(data));
-  $('saveNote').textContent='同じブラウザなら、閉じても続きから開けます。';
- }catch{$('saveNote').textContent='この環境では、ページを閉じると進み具合は消えます。'}
-}
+'use strict';const $=id=>document.getElementById(id),$$=s=>Array.from(document.querySelectorAll(s));let studentNo=10;const fmt=n=>n.toLocaleString('ja-JP',{maximumFractionDigits:2,minimumFractionDigits:0}),th=n=>studentNo*2**n/100;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;const text=(x,y,s,attr='')=>`<text x="${x}" y="${y}" ${attr}>${s}</text>`;const poly=(points,fill,stroke='#4e8490',width=1.2)=>`<polygon points="${points.map(p=>p.join(',')).join(' ')}" fill="${fill}" stroke="${stroke}" stroke-width="${width}" stroke-linejoin="round"/>`;
+function selectLab(n){for(const i of [1,2,3]){$('lab'+i).hidden=i!==n;$('tab'+i).setAttribute('aria-selected',String(i===n))}window.scrollTo(0,0)}$$('[data-lab]').forEach(b=>b.onclick=()=>selectLab(+b.dataset.lab));
 // 40cm四方。常に同じ縮尺で投影し、縦横交互に半分にする。
 const dimensions=n=>({w:400/2**Math.ceil(n/2),d:400/2**Math.floor(n/2),h:th(n)});
 const measure=v=>v.toLocaleString('ja-JP',{maximumFractionDigits:4});
@@ -143,7 +46,8 @@ function drawPaper(el,n,p=0,finished=false){
  const active=p>0&&!finished, shown=finished?n+1:n, dim=dimensions(n), now=dimensions(shown), axis=n%2===0?'x':'y';
  const theta=Math.PI*p,c=Math.cos(theta),sn=Math.sin(theta), half=(axis==='x'?dim.w:dim.d)/2, cross=axis==='x'?dim.d:dim.w;
  // A固定、Bは折り軸（紙の上面）を中心に180度回転。厚さもモデル値で描画。
- const proj=([x,y,z])=>[220+.52*x+.24*y,145+.19*y-.42*z];
+ const scale=Math.min(1,0.12/(studentNo/100));
+ const proj=([x,y,z])=>[220+scale*(.52*x+.24*y),145+scale*(.19*y-.42*z)];
  const xyz=(u,v,z)=>axis==='x'?[u,v,z]:[v,u,z];
  const offset=finished?now:dim;
  const place=a=>[a[0]-200+offset.w/2,a[1]-200+offset.d/2,a[2]];
@@ -186,61 +90,15 @@ function drawPaper(el,n,p=0,finished=false){
 }
 function inspect(id,n,split=false){const count=2**n, pitch=8, H=count*pitch, el=$('inspect'+id);let s=`<svg viewBox="0 0 300 ${H+2}" preserveAspectRatio="none" style="height:${H+2}px" role="img" aria-label="${count}層をすべて表示"><rect x="50" y="1" width="230" height="${H}" fill="#a7d2e7"/>`;if(split)s+=`<rect x="50" y="1" width="230" height="${H/2}" fill="#f5c381"/>`;let path='';for(let j=0;j<=count;j++)path+=`M50 ${1+j*pitch}H280`;s+=`<path d="${path}" stroke="#527d87" stroke-width=".65" vector-effect="non-scaling-stroke" fill="none"/><path d="M50 1V${H+1}M280 1V${H+1}" stroke="#527d87" fill="none"/>`;for(let j=1;j<=count;j++){if(j===1||j===count||j%16===0)s+=`<text x="45" y="${1+(j-.5)*pitch}" text-anchor="end" dominant-baseline="central" font-size="8">${j}</text>`}el.innerHTML=s+'</svg>';$('inspectLabel'+id).textContent=`全${fmt(count)}層。1本ずつ区切っています。${count>16?'上下にスクロールできます。':''}`;el.scrollTop=0;}
 function animate(duration,frame){return new Promise(resolve=>{if(reduce){frame(1);resolve();return}let start;function tick(ts){if(start===undefined)start=ts;let p=Math.min(1,(ts-start)/duration),e=(1-Math.cos(p*Math.PI))/2;frame(e);if(p<1)requestAnimationFrame(tick);else resolve()}requestAnimationFrame(tick)})}
-let n=0,visited=0,busy1=false,limit=6,folded=false;function update1(){const d=th(n);$('count1').innerHTML=`${n}<small> 回</small>`;$('layers1').innerHTML=`${fmt(2**n)}<small> 層</small>`;$('thick1').innerHTML=`${fmt(d)}<small> mm</small>`;$('table1').innerHTML=Array.from({length:Math.max(7,visited+1)},(_,i)=>`<tr class="${i===n?'current':''}"><td>${i}</td><td class="${i>visited?'pending':''}">${i<=visited?fmt(2**i):'—'}</td><td class="${i>visited?'pending':''}">${i<=visited?fmt(th(i)):'—'}</td></tr>`).join('');$('do1').disabled=busy1||n>=limit;$('undo1').disabled=busy1||n===0;$('reset1').disabled=busy1;$('do1').textContent=busy1?'折っています…':n>=limit?'観察完了！':'半分に折る';$('next1').hidden=visited<6;$('extra1').hidden=visited<6||limit>6;$('extra1').disabled=busy1;$('task1').innerHTML=visited>=6?'<strong>問2へ</strong><br>表をプリントに写して、回数と理論上の厚さの関係を自分で式にしよう。':'<strong>やること</strong><br>6回まで折って、問2の表に記録しよう。'}
-function static1(write=true){drawPaper($('fold1'),folded&&n>0?n-1:n,0,folded&&n>0);update1();inspect('1',n,n>0);if(write)saveClass('one')}
-$('do1').onclick=async()=>{
- if(busy1||n>=limit)return;
- const fold=$('do1'),keyboard=document.activeElement===fold&&fold.matches(':focus-visible');
- busy1=true;update1();
- await animate(1200,p=>drawPaper($('fold1'),n,p,p===1));
- n++;visited=Math.max(visited,n);busy1=false;folded=true;static1();
- if(keyboard&&!$('lab1').hidden&&document.activeElement===document.body){
-  if(fold.disabled)$('record1').focus();else fold.focus({preventScroll:true});
- }
-};
-$('undo1').onclick=()=>{if(!busy1&&n>0){n--;folded=n>0;static1()}};$('reset1').onclick=()=>{if(!busy1){n=0;visited=0;limit=6;folded=false;static1()}};$('extra1').onclick=()=>{limit=10;update1();saveClass('one')};
-let pred=null,busy2=false,done2=false;function before2(){drawPaper($('foldA'),1);drawPaper($('foldB'),10);inspect('A',1);inspect('B',10);$('afterA').textContent='？';$('afterB').textContent='？';$('compare2').hidden=true;$('calcHint2').open=false;$('calcCheck2').open=false;$('do2').disabled=false;$('do2').textContent='2つの紙を、もう1回折る';$('status2').textContent='';done2=false}
-$$('[data-pred]').forEach(b=>b.onclick=()=>{if(busy2||done2)return;pred=b.dataset.pred;$$('[data-pred]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));$('experiment').hidden=false;if(!done2)before2();saveClass('two')});
-function drawBars(p=1){$('barsPhone2').style.setProperty('--grow',p);let s='',x=108,w=420,max=204.8;for(let i=0;i<2;i++){let b=i?102.4:.2,y=35+i*42,bw=w*b/max;s+=text(7,y+15,i?'10→11回':'1→2回','font-size="13" font-weight="bold"')+`<rect x="${x}" y="${y}" width="${bw}" height="22" fill="#2976a4"/><rect x="${x+bw}" y="${y}" width="${bw*p}" height="22" fill="#e3933b"/>`;if(!i)s+=`<path d="M${x+1} ${y} L${x+20} ${y-16}" stroke="#60747c"/>`+text(x+24,y-12,'0.2 → 0.4 mm','font-size="12"');else s+=text(x+bw-5,y+15,'102.4','text-anchor="end" font-size="12" style="fill:white"')+(p>.8?text(x+bw+bw*p/2,y+15,'+102.4','text-anchor="middle" font-size="12"'):'')}
-s+=`<path d="M${x} 113 H${x+w}" stroke="#60747c"/>`;[0,51.2,102.4,153.6,204.8].forEach(v=>{let xx=x+w*v/max;s+=`<path d="M${xx} 109 V118" stroke="#60747c"/>`+text(xx,132,fmt(v),'text-anchor="middle" font-size="11"')});s+=text(540,148,'mm','text-anchor="end" font-size="11"');s+=`<rect x="5" y="155" width="545" height="80" rx="8" fill="#fff" stroke="#dce7e7"/>`+text(16,172,'1→2回の拡大図（512倍）','font-size="12" font-weight="bold"')+`<rect x="${x}" y="181" width="${w/2}" height="22" fill="#2976a4"/><rect x="${x+w/2}" y="181" width="${w/2*p}" height="22" fill="#e3933b"/>`+text(x+w/4,196,'0.2','text-anchor="middle" font-size="12" style="fill:white"')+(p>.8?text(x+w*.75,196,'+0.2','text-anchor="middle" font-size="12"'):'');[0,.2,.4].forEach(v=>{s+=text(x+w*v/.4,220,fmt(v),'text-anchor="middle" font-size="11"')});s+=text(540,232,'mm','text-anchor="end" font-size="11"');$('bars').innerHTML=s}
-function finish2(){
- drawPaper($('foldA'),1,1,true);drawPaper($('foldB'),10,1,true);
- inspect('A',2,true);inspect('B',11,true);
- $('afterA').innerHTML='0.4 <small>mm</small>';$('afterB').innerHTML='204.8 <small>mm</small>';
- drawBars(0);$('compare2').hidden=false;$('status2').textContent='折り終わり！ 下の図を比べよう。';
- $('do2').textContent='折り終わり';$('do2').disabled=true;
- $$('[data-pred]').forEach(b=>b.disabled=true);
- done2=true;
-}
-$('do2').onclick=async()=>{
- if(!pred||busy2||done2)return;
- busy2=true;$('do2').disabled=true;$('replay2').disabled=true;$('reset2').disabled=true;$$('[data-pred]').forEach(b=>b.disabled=true);
- $('do2').textContent='折っています…';$('status2').textContent='2つの紙を同時に折っています。';
- await animate(1500,p=>{drawPaper($('foldA'),1,p,p===1);drawPaper($('foldB'),10,p,p===1)});
- finish2();saveClass('two');await animate(650,p=>drawBars(p));busy2=false;$('replay2').disabled=false;$('reset2').disabled=false;
-};
-$('replay2').onclick=()=>{if(!busy2){before2();$('do2').click()}};
-$('reset2').onclick=()=>{if(busy2)return;pred=null;before2();$$('[data-pred]').forEach(b=>{b.disabled=false;b.setAttribute('aria-pressed','false')});$('experiment').hidden=true;saveClass('two');window.scrollTo(0,0)};
-function restoreClass(){
- let v;
- try{v=JSON.parse(localStorage.getItem(STORE12)||'null')}catch{}
- if(v&&v.one&&[6,10].includes(v.one.limit)){
-  const j=v.one;
-  if(Number.isInteger(j.n)&&Number.isInteger(j.visited)&&0<=j.n&&j.n<=j.visited&&j.visited<=j.limit){
-   n=j.n;visited=j.visited;limit=j.limit;folded=n>0;
-  }
- }
- static1(false);before2();
- if(v&&v.two&&['same','different'].includes(v.two.pred)){
-  pred=v.two.pred;$('experiment').hidden=false;
-  $$('[data-pred]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.pred===pred)));
-  if(v.two.done===true){finish2();drawBars(1)}
- }
- const link=new URLSearchParams(location.search).get('lab');
- const initial=/^[123]$/.test(link||'')?Number(link):[1,2,3].includes(v&&v.lab)?v.lab:1;
- selectLab(initial,false,false);
- saveClass();
-}
+let n=0,visited=0,busy1=false,limit=6,folded=false;function update1(){const d=th(n);$('count1').innerHTML=`${n}<small> 回</small>`;$('layers1').innerHTML=`${fmt(2**n)}<small> 層</small>`;$('thick1').innerHTML=`${fmt(d)}<small> mm</small>`;$('table1').innerHTML=Array.from({length:Math.max(7,visited+1)},(_,i)=>`<tr class="${i===n?'current':''}"><td>${i}</td><td class="${i>visited?'pending':''}">${i<=visited?fmt(2**i):'—'}</td><td class="${i>visited?'pending':''}">${i<=visited?fmt(th(i)):'—'}</td></tr>`).join('');$('do1').disabled=busy1||n>=limit;$('undo1').disabled=busy1||n===0;$('reset1').disabled=busy1;$('do1').textContent=busy1?'折っています…':n>=limit?'観察完了！':'半分に折る';$('next1').hidden=visited<6;$('extra1').hidden=visited<6||limit>6;$('extra1').disabled=busy1;$('task1').innerHTML=visited>=6?'<strong>問2へ</strong><br>表を記録し、回数と厚さの関係を式で表そう。':'<strong>やること</strong><br>6回まで折って、問2の表に記録しよう。'}
+function static1(){drawPaper($('fold1'),folded&&n>0?n-1:n,0,folded&&n>0);update1();inspect('1',n,n>0)}
+$('do1').onclick=async()=>{if(busy1||n>=limit)return;busy1=true;update1();await animate(1200,p=>drawPaper($('fold1'),n,p,p===1));n++;visited=Math.max(visited,n);busy1=false;folded=true;static1()};$('undo1').onclick=()=>{if(!busy1&&n>0){n--;folded=n>0;static1()}};$('reset1').onclick=()=>{if(!busy1){n=0;visited=0;limit=6;folded=false;static1()}};$('extra1').onclick=()=>{limit=10;update1()};
+let pred=null,busy2=false,done2=false;function before2(){$('beforeA').innerHTML=fmt(th(1))+' <small>mm</small>';$('beforeB').innerHTML=fmt(th(10))+' <small>mm</small>';$('answerGrid').innerHTML=[1,10].map(k=>`<div><b>${k}回 → ${k+1}回</b><p class="formula">${fmt(th(k+1))} − ${fmt(th(k))} = ${fmt(th(k))} mm</p><p class="formula"><span class="fraction"><span>${fmt(th(k+1))}</span><span>${fmt(th(k))}</span></span> = 2 倍</p></div>`).join('');drawPaper($('foldA'),1);drawPaper($('foldB'),10);inspect('A',1);inspect('B',10);$('afterA').textContent='？';$('afterB').textContent='？';$('compare2').hidden=true;$('do2').disabled=false;$('do2').textContent='2つの紙を、もう1回折る';$('status2').textContent='';done2=false}
+$$('[data-pred]').forEach(b=>b.onclick=()=>{if(busy2||done2)return;pred=b.dataset.pred;$$('[data-pred]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));$('experiment').hidden=false;if(!done2)before2()});
+function drawBars(p=1){let s='',x=108,w=420,max=th(11);for(let i=0;i<2;i++){let b=i?th(10):th(1),y=35+i*42,bw=w*b/max;s+=text(7,y+15,i?'10→11回':'1→2回','font-size="13" font-weight="bold"')+`<rect x="${x}" y="${y}" width="${bw}" height="22" fill="#2976a4"/><rect x="${x+bw}" y="${y}" width="${bw*p}" height="22" fill="#e3933b"/>`;if(!i)s+=`<path d="M${x+1} ${y} L${x+20} ${y-16}" stroke="#60747c"/>`+text(x+24,y-12,`${fmt(th(1))} → ${fmt(th(2))} mm`,'font-size="12"');else s+=text(x+bw-5,y+15,fmt(th(10)),'text-anchor="end" font-size="12" style="fill:white"')+(p>.8?text(x+bw+bw*p/2,y+15,'+'+fmt(th(10)),'text-anchor="middle" font-size="12"'):'')}
+s+=`<path d="M${x} 113 H${x+w}" stroke="#60747c"/>`;[0,max/4,max/2,max*3/4,max].forEach(v=>{let xx=x+w*v/max;s+=`<path d="M${xx} 109 V118" stroke="#60747c"/>`+text(xx,132,fmt(v),'text-anchor="middle" font-size="11"')});s+=text(540,148,'mm','text-anchor="end" font-size="11"');s+=`<rect x="5" y="155" width="545" height="80" rx="8" fill="#fff" stroke="#dce7e7"/>`+text(16,172,'1→2回の拡大図（512倍）','font-size="12" font-weight="bold"')+`<rect x="${x}" y="181" width="${w/2}" height="22" fill="#2976a4"/><rect x="${x+w/2}" y="181" width="${w/2*p}" height="22" fill="#e3933b"/>`+text(x+w/4,196,fmt(th(1)),'text-anchor="middle" font-size="12" style="fill:white"')+(p>.8?text(x+w*.75,196,'+'+fmt(th(1)),'text-anchor="middle" font-size="12"'):'');[0,th(1),th(2)].forEach(v=>{s+=text(x+w*v/th(2),220,fmt(v),'text-anchor="middle" font-size="11"')});s+=text(540,232,'mm','text-anchor="end" font-size="11"');$('bars').innerHTML=s}
+$('do2').onclick=async()=>{if(!pred||busy2||done2)return;busy2=true;$('do2').disabled=true;$$('[data-pred]').forEach(b=>b.disabled=true);$('do2').textContent='折っています…';$('status2').textContent='2つの紙を同時に折っています。';await animate(1500,p=>{drawPaper($('foldA'),1,p,p===1);drawPaper($('foldB'),10,p,p===1)});inspect('A',2,true);inspect('B',11,true);$('afterA').innerHTML=fmt(th(2))+' <small>mm</small>';$('afterB').innerHTML=fmt(th(11))+' <small>mm</small>';$('compare2').hidden=false;$('status2').textContent='折り終わり！ 下の図を比べよう。';$('do2').textContent='折り終わり';await animate(650,p=>drawBars(p));busy2=false;done2=true};
+$('replay2').onclick=()=>{if(!busy2){before2();$('do2').click()}};$('reset2').onclick=()=>{if(busy2)return;pred=null;before2();$$('[data-pred]').forEach(b=>{b.disabled=false;b.setAttribute('aria-pressed','false')});$('experiment').hidden=true;window.scrollTo(0,0)};static1();before2();if(new URLSearchParams(location.search).get('lab')==='2')selectLab(2);
 // LAB 03: compare the ideal thickness with rounded reference distances.
 const LY3=9460000000000;
 const targets3=[
@@ -249,129 +107,31 @@ const targets3=[
  {name:'天の川銀河の直径',short:'天の川銀河',label:'約10万 光年',km:100000*LY3,kind:'galaxy'},
  {name:'観測可能な宇宙の直径',short:'観測可能な宇宙（直径）',label:'約920億 光年',km:92e9*LY3,kind:'diameter'}
 ];
-const MAX3=120, STORE3='paper-fold-lab:v6:space';
-const kmAt3=k=>2**k/1e7;
-const valid3=k=>Number.isInteger(k)&&k>=0&&k<=MAX3;
-function start3(){return targets3.map(()=>({last:null,seen:[]}))}
-let n3=0,target3=0,busy3=false,logs3=start3(),spaceSaveFailed=false;
-function readSpace3(){
- const raw=localStorage.getItem(STORE3);
- let saved;
- try{saved=JSON.parse(raw||'null')}catch{}
- if(!saved||!Array.isArray(saved.logs)||saved.logs.length!==targets3.length){
-  return {target:0,logs:start3()};
- }
- const target=Number.isInteger(saved.target)&&saved.target>=0&&saved.target<targets3.length?saved.target:0;
- const logs=saved.logs.map(x=>x&&valid3(x.last)&&Array.isArray(x.seen)?{last:x.last,seen:[...new Set(x.seen.filter(valid3))]}:{last:null,seen:[]});
- return {target,logs};
-}
-try{
- const saved=readSpace3();
- logs3=saved.logs;target3=saved.target;n3=logs3[target3].last??0;
-}catch{}
-function pullLogs3(){
- // Keep in-page records if saving was unavailable; otherwise don't overwrite observations
- // made in another tab, including after a reset.
- if(!spaceSaveFailed)try{logs3=readSpace3().logs}catch{}
-}
-function sci3(v){if(v===0)return '0';if(v>=0.001&&v<1e6)return v.toLocaleString('ja-JP',{maximumSignificantDigits:6});let [a,b]=v.toExponential(4).split('e');return Number(a)+' × 10<sup>'+Number(b)+'</sup>'}
-function unit3(i){return i<2?'km':'光年'}
-function rawThickness3(k,i){return kmAt3(k)/(i<2?1:LY3)}
-function observed3(k,i){return sci3(rawThickness3(k,i))}
-function thickness3(k,i){const d=kmAt3(k);return (i<2&&d<.001?sci3(d*1e6)+' mm':i<2&&d<1?sci3(d*1e3)+' m':observed3(k,i)+' '+unit3(i))}
+let n3=0, target3=0, busy3=false, seen3=new Set([0]);
+const kmAt3=k=>studentNo*2**k/1e8;
+function sci3(v){if(v===0)return '0';if(v>=0.001&&v<1e6)return v.toLocaleString('ja-JP',{maximumSignificantDigits:6});let [a,b]=v.toExponential(5).split('e');return `${Number(a)} × 10<sup>${Number(b)}</sup>`}
+function thickness3(k){const d=kmAt3(k);if(d<0.001)return sci3(d*1e6)+' mm';if(d<1)return sci3(d*1000)+' m';if(d<LY3)return sci3(d)+' km';return sci3(d/LY3)+' 光年'}
 function art3(kind){if(kind==='moon')return '<circle cx="450" cy="79" r="40" fill="url(#moonG3)"/><g fill="#a4abc0" opacity=".55"><circle cx="434" cy="62" r="8"/><circle cx="462" cy="91" r="11"/><circle cx="442" cy="101" r="5"/><circle cx="470" cy="59" r="5"/></g>';if(kind==='sun'||kind==='star')return `<circle cx="450" cy="79" r="62" fill="url(#glow3)"/><circle cx="450" cy="79" r="36" fill="${kind==='sun'?'url(#sunG3)':'#ffb49a'}"/>`;if(kind==='galaxy')return `<g transform="translate(450 79) rotate(-23)"><ellipse rx="66" ry="34" fill="url(#glowBlue3)"/><g fill="none" stroke-linecap="round">${[0,120,240].map(a=>`<path transform="rotate(${a})" d="M0 0 Q38 -13 45 14 Q22 48 -46 29" stroke="#9caeff" stroke-width="5" opacity=".65"/>`).join('')}</g><ellipse rx="15" ry="9" fill="#fff4d6"/></g>`;return `<g transform="translate(450 79)"><circle r="52" fill="url(#glowBlue3)" stroke="#9baee8" stroke-dasharray="3 4"/>${Array.from({length:36},(_,i)=>{let a=i*2.39996,r=48*Math.sqrt((i+.5)/36);return `<circle cx="${(r*Math.cos(a)).toFixed(2)}" cy="${(r*Math.sin(a)).toFixed(2)}" r="${i%3===0?2:1}" fill="#c4d2ff"/>`}).join('')}<path d="${kind==='radius'?'M0 0 H52':'M-52 0 H52'}" stroke="#f9d99d" stroke-width="2"/><circle r="3" fill="#fff"/></g>`}
 function scene3(kFloat,idx){let t=targets3[idx],ratio=kmAt3(kFloat)/t.km, end=50+440*Math.min(1,ratio),stars=Array.from({length:55},(_,i)=>`<circle cx="${(i*137.51)%534+3}" cy="${(i*47.83)%142+2}" r="${i%8===0?1.5:.65}" fill="#c2d5ff" opacity="${i%3===0?.8:.35}"/>`).join('');let ref=idx<2?'地球からの距離':'大きさの比較';$('space3').innerHTML=`<defs><radialGradient id="moonG3" cx="33%" cy="30%"><stop stop-color="#f3f5ff"/><stop offset="1" stop-color="#818fa7"/></radialGradient><radialGradient id="sunG3"><stop stop-color="#fff5b0"/><stop offset="1" stop-color="#ed8a3c"/></radialGradient><radialGradient id="glow3"><stop stop-color="#ffb451" stop-opacity=".65"/><stop offset="1" stop-color="#ffb451" stop-opacity="0"/></radialGradient><radialGradient id="glowBlue3"><stop stop-color="#c6d3ff" stop-opacity=".65"/><stop offset="1" stop-color="#8998f8" stop-opacity=".07"/></radialGradient></defs>${stars}<g>${idx<2?'<circle cx="54" cy="78" r="25" fill="#3e91c8"/><path d="M35 64 Q43 49 58 57 L66 66 59 74 68 85 51 98 40 85Z" fill="#7bc8a7"/><text x="54" y="119" text-anchor="middle" font-size="13">地球</text>':'<text x="54" y="85" font-size="14" text-anchor="middle">厚さ</text>'}${art3(t.kind)}<text x="450" y="137" font-size="13" text-anchor="middle">${t.short}</text></g><text x="50" y="156" font-size="12">${ref}（目標ごとに縮尺を変更）</text><rect x="50" y="169" width="440" height="13" rx="6" fill="#415473"/><rect x="50" y="169" width="${Math.max(0,end-50)}" height="13" rx="6" fill="#f5cb83"/><path d="M490 162V189" stroke="#fff" stroke-width="2"/><text x="50" y="204" font-size="12">0</text><text x="490" y="204" text-anchor="end" font-size="12">目標の長さ</text><text x="270" y="225" text-anchor="middle" font-size="13" font-weight="bold">${ratio>=1?'目標の長さ以上！':ratio<.0001?'目標に対してまだごくわずか':(ratio*100).toLocaleString('ja-JP',{maximumFractionDigits:2})+'% に到達'}</text>`}
-function reached3(k,i){return kmAt3(k)>=targets3[i].km}
-function confirmed3(i){
- const seen=new Set(logs3[i].seen);
- for(const k of seen)if(k>0&&seen.has(k-1)&&!reached3(k-1,i)&&reached3(k,i))return k;
- return null;
-}
-function save3(){
- try{
-  localStorage.setItem(STORE3,JSON.stringify({logs:logs3,target:target3}));
-  spaceSaveFailed=false;
-  $('storage3').textContent='探索記録はこのブラウザにだけ保存されます。提出はプリントで。';
- }catch{spaceSaveFailed=true;$('storage3').textContent='この環境では、ページを閉じると探索記録は消えます。'}
-}
-function noteVisit3(pull=true){
- if(pull)pullLogs3();
- const item=logs3[target3];item.last=n3;
- item.seen=item.seen.filter(k=>k!==n3);item.seen.push(n3);
- save3();
-}
-function clearError3(){
- $('jumpError3').hidden=true;$('jumpError3').textContent='';$('jump3').removeAttribute('aria-invalid');
-}
-const task3=[
- '<strong>問4　月まで</strong><br>届く回と、届かないその1回前を比べよう。2つの厚さをプリントに写し、最小になる理由は問2の式を使って自分で説明しよう。',
- '<strong>問5　月のその先へ</strong><br>太陽・天の川銀河・観測可能な宇宙の3つを調べよう。月の回数と比べて、気づいたことをプリントに書こう。'
-];
-$('targetList3').innerHTML=targets3.map((t,i)=>'<button type="button" data-target3="'+i+'" aria-pressed="false"><b>'+['月まで','太陽まで','天の川銀河の直径','観測可能な宇宙の直径'][i]+'</b><small></small></button>').join('');
-const targetButtons3=$$('[data-target3]');
-function refresh3(){
- const t=targets3[target3],reached=reached3(n3,target3),c=confirmed3(target3),history=logs3[target3].seen;
- $('goal3').textContent=t.name;$('distance3').textContent=t.label;
- $('stage3').textContent='目標 '+(target3+1)+' / '+targets3.length;
- $('count3').innerHTML=n3+'<small> 回</small>';
- $('thick3').innerHTML=thickness3(n3,target3);$('jump3').value=n3;
- scene3(n3,target3);
- $('spaceStatus3').textContent=busy3?'厚さを比べています…':c!==null?'届く回と、その1回前を確認しました。':reached?'届いた！ 回数を減らして、届かない回を探そう。':(history.some(k=>k>n3&&reached3(k,target3))?'まだ届かない。届いた回との間を調べよう。':'まだ届かない。回数を増やしてみよう。');
- $('next3').hidden=c===null||target3===targets3.length-1;$('next3').disabled=busy3;
- for(const id of ['do3','five3','back3','go3','reset3','jump3'])$(id).disabled=busy3;
- $('do3').disabled=busy3||n3===MAX3;$('five3').disabled=busy3||n3===MAX3;$('back3').disabled=busy3||n3===0;
- $('exact3').textContent='層の数：'+(2n**BigInt(n3)).toLocaleString('ja-JP')+' 層';$('km3').innerHTML='厚さ：'+sci3(kmAt3(n3))+' km';$('ly3').innerHTML='光年：'+sci3(kmAt3(n3)/LY3)+' 光年';
- targetButtons3.forEach((btn,i)=>{
-  const checked=confirmed3(i)!==null, active=i===target3, sub=btn.querySelector('small');
-  btn.setAttribute('aria-pressed',String(active));btn.disabled=busy3;
-  sub.textContent=checked?'確認済み':i===0?'問4':'問5';
-  sub.className=checked?'checked3':'';
- });
- const rows=c===null?history.slice(-3).sort((a,b)=>a-b):[c-1,c];
- $('worksheetTask3').innerHTML=task3[target3===0?0:1];
- $('recordUnit3').textContent='厚さ（'+unit3(target3)+'）';
- $('journal3').textContent='記録：'+t.name;
- $('recordHint3').textContent=c===null?'調べた回数だけ表示。'+(history.length>3?'直近の3件です。':''):target3===0?'この2行を問4の表に写そう。':'「初めて届くとき」の回数を問5に書こう。';
- $('records3').innerHTML=rows.map(k=>{
-  const ok=reached3(k,target3), mark=c!==null?(k===c?'初めて届くとき':'届く1回前'):(ok?'届く':'届かない');
-  return '<tr data-current="'+String(k===n3)+'"><th scope="row">'+k+' 回</th><td>'+observed3(k,target3)+'</td><td class="'+(ok?'reach3':'not3')+'">'+mark+'</td></tr>';
- }).join('');
-}
-async function move3(k){
- if(busy3||!valid3(k)||k===n3)return;
- const old=n3,origin=document.activeElement;busy3=true;clearError3();refresh3();
- if(k>old){$('pulse3').classList.remove('active');void $('pulse3').offsetWidth;$('pulse3').classList.add('active')}
- await animate(450,p=>scene3(old+(k-old)*p,target3));
- n3=k;busy3=false;$('pulse3').classList.remove('active');noteVisit3();refresh3();
- // Disabling a focused control during the animation can move keyboard focus to <body>.
- // Return it only if the user hasn't already moved on to a different control or lab.
- if(!$('lab3').hidden&&document.activeElement===document.body&&['jump3','go3','do3','five3','back3'].includes(origin?.id)){
-  const resume=origin.disabled?(n3===MAX3?$('back3'):$('do3')):origin;
-  resume.focus({preventScroll:true});
- }
-}
-function selectTarget3(i){
- if(busy3||!targets3[i]||target3===i)return;
- pullLogs3();
- target3=i;
- n3=logs3[i].last??n3;
- clearError3();noteVisit3(false);refresh3();
-}
-targetButtons3.forEach((btn,i)=>btn.addEventListener('click',()=>selectTarget3(i)));
-$('do3').onclick=()=>move3(Math.min(MAX3,n3+1));$('back3').onclick=()=>move3(Math.max(0,n3-1));$('five3').onclick=()=>move3(Math.min(MAX3,n3+5));
-$('go3').onclick=()=>{
- const el=$('jump3'),str=el.value.trim().replace(/[０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-65248));
- if(!/^\d{1,3}$/.test(str)||!valid3(Number(str))){
-  $('jumpError3').textContent='0〜120の整数を入れてください。';$('jumpError3').hidden=false;el.setAttribute('aria-invalid','true');el.focus();return;
- }
- clearError3();if(Number(str)===n3){el.value=n3;return;}move3(Number(str));
-};
-$('jump3').addEventListener('input',clearError3);
-$('jump3').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();$('go3').click()}});
-$('reset3').onclick=()=>{if(!busy3){n3=0;target3=0;logs3=start3();clearError3();noteVisit3(false);refresh3();$('reset3').closest('details').open=false;targetButtons3[0].focus()}};
-$('next3').onclick=()=>{if(confirmed3(target3)!==null&&target3<targets3.length-1){const i=target3+1;selectTarget3(i);targetButtons3[i].focus()}};
-noteVisit3(false);refresh3();
-$('journalJump3').onclick=()=>{$('journal3').focus({preventScroll:true});$('journal3').scrollIntoView({block:'start',behavior:reduce?'auto':'smooth'})};
-$('controlsJump3').onclick=()=>{const b=$('do3').disabled?$('go3'):$('do3');b.focus({preventScroll:true});$('controlRow3').scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'})};
-restoreClass();
+function confirmed3(t){for(const k of seen3){if(k>0&&seen3.has(k-1)&&kmAt3(k-1)<t.km&&kmAt3(k)>=t.km)return k}return null}
+function refresh3(){let t=targets3[target3],reached=kmAt3(n3)>=t.km;seen3.add(n3);$('goal3').textContent=t.name;$('distance3').textContent=t.label;$('stage3').textContent=`目標 ${target3+1} / ${targets3.length}`;$('count3').innerHTML=n3+'<small> 回</small>';$('thick3').innerHTML=thickness3(n3);$('jump3').value=n3;scene3(n3,target3);let c=confirmed3(t);$('spaceStatus3').textContent=c!==null?`最小 ${c}回を確認！`:reached?'届いた！ 1回前も確かめよう。':'まだ届かない。さらに折ってみよう。';$('next3').hidden=!reached||target3===targets3.length-1;$('next3').disabled=busy3;for(const id of ['do3','five3','back3','go3','reset3','jump3'])$(id).disabled=busy3; $('do3').disabled=busy3||n3===120;$('five3').disabled=busy3||n3===120;$('back3').disabled=busy3||n3===0; $('exact3').textContent='層の数：'+(2n**BigInt(n3)).toLocaleString('ja-JP')+' 層';$('km3').innerHTML='厚さ：'+sci3(kmAt3(n3))+' km';$('recordKm3').innerHTML='記録用の厚さ：<b>'+sci3(kmAt3(n3))+' km</b>';$('ly3').innerHTML='光年：'+sci3(kmAt3(n3)/LY3)+' 光年';$('records3').innerHTML=targets3.map((x,i)=>{let v=confirmed3(x),ok=kmAt3(n3)>=x.km;return `<div class="record3 ${i===target3?'active':''}"><div><b>${x.name}</b><small>${x.label}</small></div><div class="result3 ${v!==null?'confirmed3':''}">${v!==null?`${v}回<br>${sci3(kmAt3(v))} km<br>確認済み`:ok?'到達（現在）':'未到達（現在）'}</div></div>`}).join('')}
+async function move3(k){if(busy3||!Number.isInteger(k)||k<0||k>120||k===n3)return;let old=n3;busy3=true;refresh3();if(k>old){$('pulse3').classList.remove('active');void $('pulse3').offsetWidth;$('pulse3').classList.add('active')}await animate(580,p=>scene3(old+(k-old)*p,target3));n3=k;busy3=false;$('pulse3').classList.remove('active');refresh3()}
+$('do3').onclick=()=>move3(Math.min(120,n3+1));$('back3').onclick=()=>move3(Math.max(0,n3-1));$('five3').onclick=()=>move3(Math.min(120,n3+5));$('go3').onclick=()=>{let el=$('jump3');if(!el.checkValidity()||el.value===''){el.reportValidity();return}move3(Number(el.value))};$('jump3').addEventListener('keydown',e=>{if(e.key==='Enter')$('go3').click()});$('reset3').onclick=()=>{if(!busy3){n3=0;target3=0;seen3=new Set([0]);refresh3()}};$('next3').onclick=()=>{if(!busy3&&target3<targets3.length-1&&kmAt3(n3)>=targets3[target3].km){target3++;refresh3();$('space3').classList.remove('scene3');void $('space3').getBoundingClientRect();$('space3').classList.add('scene3')}};refresh3();
+const initialLab3=new URLSearchParams(location.search).get('lab');if(initialLab3==='3')selectLab(3);
+
+let appliedNo=null;
+$('studentForm').addEventListener('submit',e=>{
+ e.preventDefault();const input=$('studentNo');const val=Number(input.value);
+ if(!Number.isInteger(val)||val<1||val>40||!input.checkValidity()){input.reportValidity();return;}
+ if(busy1||busy2||busy3){$('studentStatus').textContent='折り終わってから変更してください。';return;}
+ if(appliedNo===val){$('studentStatus').textContent=`${val}番｜${fmt(val/100)} mm`;return;}
+ if(appliedNo!==null&&!confirm('出席番号を変更すると、すべての観察記録がリセットされます。変更しますか？')){input.value=appliedNo;return;}
+ studentNo=val;appliedNo=val;
+ $$('.initialThickness').forEach(el=>el.textContent=fmt(val/100));
+ $('studentStatus').textContent=`${val}番｜${fmt(val/100)} mm`;
+ $('labContent').hidden=false;
+ n=0;visited=0;limit=6;folded=false;static1();
+ pred=null;before2();$$('[data-pred]').forEach(b=>{b.disabled=false;b.setAttribute('aria-pressed','false')});$('experiment').hidden=true;
+ n3=0;target3=0;seen3=new Set([0]);refresh3();selectLab(1);
+});
 </script></body></html>
